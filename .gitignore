@@ -1,0 +1,6 @@
+*.dll
+*.lib
+*.pdb
+BloodMoneyTiming.log
+.zig-cache/
+zig-out/
